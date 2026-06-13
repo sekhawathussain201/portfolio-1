@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Skills</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <div class="page-loader"><div class="loader-ring"></div></div>
+  <div class="page-transition"></div>
+
+  <div class="bg-gradient">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <div class="grid-overlay"></div>
+  <canvas id="particles"></canvas>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">SH</span>
+      <span class="logo-text">Sekhawat<span>Hussain</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <main>
+    <div class="page-header">
+      <h1>My <span class="highlight">Skills</span></h1>
+      <p>Technologies and tools I work with</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <span>Skills</span>
+      </div>
+    </div>
+
+    <section class="section" style="padding-top: 2rem;">
+      <div class="container">
+
+        <!-- Frontend Skills -->
+        <div class="skill-category animate-on-scroll">
+          <h3><span class="dot"></span> Frontend Development</h3>
+          <div class="skills-grid">
+            <div class="skill-item"><div class="icon">🌐</div><div class="name">HTML5</div></div>
+            <div class="skill-item"><div class="icon">🎨</div><div class="name">CSS3</div></div>
+            <div class="skill-item"><div class="icon">⚡</div><div class="name">JavaScript</div></div>
+            <div class="skill-item"><div class="icon">⚛️</div><div class="name">React</div></div>
+            <div class="skill-item"><div class="icon">💚</div><div class="name">Vue.js</div></div>
+            <div class="skill-item"><div class="icon">▲</div><div class="name">Next.js</div></div>
+            <div class="skill-item"><div class="icon">🌊</div><div class="name">Tailwind</div></div>
+            <div class="skill-item"><div class="icon">📦</div><div class="name">SASS</div></div>
+          </div>
+        </div>
+
+        <!-- Backend Skills -->
+        <div class="skill-category animate-on-scroll">
+          <h3><span class="dot"></span> Backend Development</h3>
+          <div class="skills-grid">
+            <div class="skill-item"><div class="icon">🟢</div><div class="name">Node.js</div></div>
+            <div class="skill-item"><div class="icon">🐍</div><div class="name">Python</div></div>
+            <div class="skill-item"><div class="icon">🗄️</div><div class="name">MongoDB</div></div>
+            <div class="skill-item"><div class="icon">🐘</div><div class="name">PostgreSQL</div></div>
+            <div class="skill-item"><div class="icon">🔥</div><div class="name">Firebase</div></div>
+            <div class="skill-item"><div class="icon">🔧</div><div class="name">Express.js</div></div>
+          </div>
+        </div>
+
+        <!-- Design & Tools -->
+        <div class="skill-category animate-on-scroll">
+          <h3><span class="dot"></span> Design & Tools</h3>
+          <div class="skills-grid">
+            <div class="skill-item"><div class="icon">🎯</div><div class="name">Figma</div></div>
+            <div class="skill-item"><div class="icon">🖌️</div><div class="name">Photoshop</div></div>
+            <div class="skill-item"><div class="icon">📐</div><div class="name">Illustrator</div></div>
+            <div class="skill-item"><div class="icon">📱</div><div class="name">Adobe XD</div></div>
+            <div class="skill-item"><div class="icon">🔀</div><div class="name">Git</div></div>
+            <div class="skill-item"><div class="icon">🐳</div><div class="name">Docker</div></div>
+          </div>
+        </div>
+
+        <!-- Proficiency Bars -->
+        <div class="animate-on-scroll" style="margin-top: 4rem;">
+          <h2 class="section-title" style="margin-bottom: 3rem;">Proficiency <span class="highlight">Levels</span></h2>
+
+          <div class="grid-2">
+            <div>
+              <div class="skill-bar-container">
+                <div class="skill-bar-header"><span>HTML / CSS</span><span>95%</span></div>
+                <div class="skill-bar"><div class="skill-bar-fill" data-width="95%"></div></div>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar-header"><span>JavaScript</span><span>90%</span></div>
+                <div class="skill-bar"><div class="skill-bar-fill" data-width="90%"></div></div>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar-header"><span>React / Vue</span><span>85%</span></div>
+                <div class="skill-bar"><div class="skill-bar-fill" data-width="85%"></div></div>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar-header"><span>UI/UX Design</span><span>80%</span></div>
+                <div class="skill-bar"><div class="skill-bar-fill" data-width="80%"></div></div>
+              </div>
+            </div>
+            <div>
+              <div class="skill-bar-container">
+                <div class="skill-bar-header"><span>Node.js</span><span>82%</span></div>
+                <div class="skill-bar"><div class="skill-bar-fill" data-width="82%"></div></div>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar-header"><span>Python</span><span>75%</span></div>
+                <div class="skill-bar"><div class="skill-bar-fill" data-width="75%"></div></div>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar-header"><span>Database Design</span><span>78%</span></div>
+                <div class="skill-bar"><div class="skill-bar-fill" data-width="78%"></div></div>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar-header"><span>DevOps / Cloud</span><span>70%</span></div>
+                <div class="skill-bar"><div class="skill-bar-fill" data-width="70%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">Certifications</h2>
+        <div class="grid-3">
+          <div class="card animate-on-scroll delay-1">
+            <div class="card-icon purple">☁️</div>
+            <h3>AWS Developer</h3>
+            <p>Amazon Web Services Certified Developer Associate</p>
+          </div>
+          <div class="card animate-on-scroll delay-2">
+            <div class="card-icon pink">🎨</div>
+            <h3>Google UX Design</h3>
+            <p>Google UX Design Professional Certificate</p>
+          </div>
+          <div class="card animate-on-scroll delay-3">
+            <div class="card-icon green">⚛️</div>
+            <h3>React Advanced</h3>
+            <p>Meta Front-End Developer Professional Certificate</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 Sekhawat Hussain. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
